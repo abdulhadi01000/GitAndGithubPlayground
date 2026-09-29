@@ -14,9 +14,6 @@ namespace
     }
 }
 
-
-
-
 int main()
 {
     printGreeting("Mohammed");
