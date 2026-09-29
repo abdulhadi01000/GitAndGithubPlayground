@@ -5,7 +5,7 @@ namespace
 {
     void printGreeting(const std::string& user)
     {
-        std::cout << "Welcome, " << user << "!\n";
+        std::cout << "Welcome to the C++ Demo, " << user << "!\n";
     }
 }
 
