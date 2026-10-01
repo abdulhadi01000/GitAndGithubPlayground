@@ -1,5 +1,6 @@
 ﻿#include <iostream>
 #include <string>
+#include "src/greeting.h"
 
 namespace
 {
@@ -16,6 +17,7 @@ namespace
 
 int main()
 {
+    git::greeting("shit");
     printGreeting("Mohammed");
     printGoodbye("Mohammed");
     return 0;
