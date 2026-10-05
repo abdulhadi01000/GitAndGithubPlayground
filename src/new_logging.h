@@ -8,9 +8,10 @@ namespace git
 	class log
 	{
 	public:
-		static void logging(const std::string& msg)
+		static void logging(const std::string& message)
 		{
-			std::cout << format("{}\n", msg);
+			std::cout << format("1. {}\n", message);
+			std::cout << format("2. {}\n", message);
 		}
 
 	private:
