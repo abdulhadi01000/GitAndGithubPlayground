@@ -21,7 +21,7 @@ int main()
     git::greeting("shit");
     printGreeting("Mohammed");
     printGoodbye("Mohammed");
-    printGoodbye("Version 1");
+    printGoodbye("Version 2");
 
     return 0;
 }
