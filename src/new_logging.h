@@ -12,6 +12,7 @@ namespace git
 		{
 			std::cout << format("1. {}\n", message);
 			std::cout << format("2. {}\n", message);
+			std::cout << format("3. {}\n", message);
 		}
 
 	private:

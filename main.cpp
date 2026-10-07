@@ -12,6 +12,7 @@ namespace
     void printGoodbye(const std::string& user)
     {
         std::cout << "Goodbye, " << user << "!\n";
+        std::cout << "Goodbye, " << user << "!\n";
     }
 }
 
