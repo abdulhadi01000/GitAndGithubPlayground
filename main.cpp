@@ -21,11 +21,9 @@ int main()
     git::greeting("shit");
     printGreeting("Mohammed");
     printGoodbye("Mohammed");
-<<<<<<< HEAD
     printGoodbye("Version 3");
-=======
     printGoodbye("Version 1");
->>>>>>> parent of f112297 (version 2)
+    printGoodbye("broken version");
 
     return 0;
 }
