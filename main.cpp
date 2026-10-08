@@ -22,6 +22,7 @@ int main()
     printGreeting("Mohammed");
     printGoodbye("Mohammed");
     printGoodbye("Version 3");
+    printGoodbye("Version 3");
     printGoodbye("Version 1");
     return 0;
 }
