@@ -7,7 +7,7 @@ endif()
 
 project ("GitAndGithubPlayground")
 
-add_executable (GitAndGithubPlayground "main.cpp")
+add_executable (GitAndGithubPlayground "main.cpp" "src/calculator.h")
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET GitAndGithubPlayground PROPERTY CXX_STANDARD 20)
